@@ -2458,10 +2458,3 @@ socket errors: 0
 - Métricas Prometheus/Grafana
 
 ---
-
-*Documento creado para el proyecto de Laboratorio de DDoS -*
-*Última actualización: Mayo 2026*
-*Guía diseñada para uso académico y de investigación*
-*Autor: Burdiles Ricardo Adrián. Estudiante de ITS Cipolletti.
-*Materia: Prácticas III 3° año
-*Profesor: Aqueveque Roberto

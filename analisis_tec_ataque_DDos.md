@@ -297,9 +297,3 @@ Para este proyecto académico, la mejor combinación sería:
 
 ---
 
-*Documento creado para el proyecto de Laboratorio de DDoS -*
-*Última actualización: Mayo 2026*
-*Guía diseñada para uso académico y de investigación*
-*Autor: Burdiles Ricardo Adrián. Estudiante de ITS Cipolletti.
-*Materia: Prácticas III 3° año
-*Profesor: Aqueveque Roberto
